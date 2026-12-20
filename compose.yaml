@@ -72,7 +72,7 @@ services:
         max-size: 10m
 
   epgstation:
-    image: ghcr.io/hiroxto/epgstation:latest@sha256:56f7d0cfcb45b3afceed9dbfbeef33511c254cbcad2f661def56ab06f3a53288
+    image: ghcr.io/hiroxto/epgstation:latest@sha256:5b1accc82ed93351f720eec90fef96f1c28dc81582eebfdea6d20dff17f7dfa1
     network_mode: host
     ports:
       - 8888:8888
