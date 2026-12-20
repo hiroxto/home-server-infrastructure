@@ -17,6 +17,16 @@
       ],
       "minimumReleaseAge": null,
       "pinDigests": true
+    },
+    {
+      "description": "Nginx はマイナーバージョンが偶数の stable 版だけを更新対象にする。",
+      "matchPackageNames": [
+        "nginx"
+      ],
+      "matchDatasources": [
+        "docker"
+      ],
+      "allowedVersions": "/^\\d+\\.\\d*[02468]\\.\\d+$/"
     }
   ]
 }
