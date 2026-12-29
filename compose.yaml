@@ -3,7 +3,7 @@
 #
 services:
   mirakurun:
-    image: ghcr.io/hiroxto/mirakurun:latest@sha256:1119096ecc37d107063590a99792dd0e001d5703af832134d3585bb3e657d34c
+    image: ghcr.io/hiroxto/mirakurun:latest@sha256:c4e1a70895fe1be64e94630067cea67ac8febfd3aa3ee7a83a12dbde9d891505
     cap_add:
       - SYS_ADMIN
       - SYS_NICE
