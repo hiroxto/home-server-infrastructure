@@ -30,7 +30,6 @@ services:
       - ./mirakurun/extra:/extra:cached
       - ./mirakurun/conf:/app-config
       - ./mirakurun/data:/app-data
-    restart: always
     logging:
       driver: json-file
       options:
@@ -44,7 +43,6 @@ services:
       - 8080:8080
     volumes:
       - ./nginx/conf.d:/etc/nginx/conf.d:cached
-    restart: always
     logging:
       driver: json-file
       options:
@@ -65,7 +63,6 @@ services:
       MYSQL_ROOT_PASSWORD: epgstation_root_passwd
       MYSQL_DATABASE: epgstation
       TZ: "Asia/Tokyo"
-    restart: always
     logging:
       options:
         max-file: "3"
@@ -90,7 +87,6 @@ services:
       TZ: "Asia/Tokyo"
     depends_on:
       - mysql
-    restart: always
     logging:
       driver: json-file
       options:
@@ -102,7 +98,6 @@ services:
     user: 1000:1000 # should be owner of volumes
     ports:
       - 4533:4533
-    restart: unless-stopped
     environment:
       TZ: "Asia/Tokyo"
       # Optional: put your config options customization here. Examples:
@@ -117,7 +112,6 @@ services:
     user: 1000:1000 # should be owner of volumes
     ports:
       - 4534:4533
-    restart: unless-stopped
     environment:
       TZ: "Asia/Tokyo"
     volumes:
